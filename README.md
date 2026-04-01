@@ -14,10 +14,11 @@ A modern To-Do List web application to manage daily tasks efficiently.
 HTML, CSS, JavaScript
 
 ## 📸 Screenshot
-![App Screenshot](screenshot.png)
+<img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/2f0bd6de-e939-4fdb-920e-c7e6c9381fc4" />
+
 
 ## 🌐 Live Demo
-https://your-netlify-link.netlify.app
+mukultodolistapp.netlify.app
 
 ## 🎯 What I Learned
 - DOM manipulation

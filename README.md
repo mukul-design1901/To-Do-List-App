@@ -18,7 +18,7 @@ HTML, CSS, JavaScript
 
 
 ## 🌐 Live Demo
-mukultodolistapp.netlify.app
+https://mukultodolistapp.netlify.app/
 
 ## 🎯 What I Learned
 - DOM manipulation
